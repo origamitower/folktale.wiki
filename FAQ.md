@@ -1,0 +1,1 @@
+Here you'll find answers to common issues or questions that people have when using Folktale.
